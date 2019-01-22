@@ -1,6 +1,7 @@
 * az.html : http://threekingdoms.wikia.com/wiki/List_of_people_of_the_Three_Kingdoms/A-Z
 
 ```
+module G
 s = read("az.html", String)
 re = r""">(?<name_hanzi>[\w ]+)</a>"""m
 
